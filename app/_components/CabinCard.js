@@ -4,22 +4,15 @@ import { UsersIcon } from "@heroicons/react/24/solid";
 
 function CabinCard({ cabin }) {
   const { id, name, maxCapacity, regularPrice, discount, image } = cabin;
-  console.log(cabin);
 
   return (
     <div className="flex border-primary-800 border">
       <div className="flex-1 relative">
-        {/* <Image
+        <Image
           src={image}
           fill
           alt={`Cabin ${name}`}
           className="object-cover border-r border-primary-800"
-        /> */}
-        <Image
-          src="https://whcqumspzbazucbtgvww.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg"
-          alt="Cabin Image"
-          width={500}
-          height={300}
         />
       </div>
 
