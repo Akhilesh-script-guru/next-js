@@ -5,11 +5,12 @@ const nextConfig = {
       {
         protocol: "https",
         hostname: "whcqumspzbazucbtgvww.supabase.co",
-        pathname: "/storage/v1/object/public/cabin-images/**",
+        port: "",
+        pathname: "/storage/v1/object/public/cabin-Images/**",
       },
     ],
   },
-  // output: "export", // Uncomment if you’re using static export
+  // output: "export",
 };
 
 export default nextConfig;

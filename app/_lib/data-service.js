@@ -132,6 +132,9 @@ export async function getBookedDatesByCabinId(cabinId) {
 export async function getSettings() {
   const { data, error } = await supabase.from("settings").select("*").single();
 
+  console.log(`data ${data}`);
+  console.log(error);
+
   // await new Promise((res) => setTimeout(res, 5000));
 
   if (error) {
@@ -167,7 +170,7 @@ export async function createGuest(newGuest) {
 
   return data;
 }
-
+/*
 export async function createBooking(newBooking) {
   const { data, error } = await supabase
     .from("bookings")
@@ -183,10 +186,11 @@ export async function createBooking(newBooking) {
 
   return data;
 }
-
+*/
 /////////////
 // UPDATE
 
+/*
 // The updatedFields is an object which should ONLY contain the updated data
 export async function updateGuest(id, updatedFields) {
   const { data, error } = await supabase
@@ -230,3 +234,4 @@ export async function deleteBooking(id) {
   }
   return data;
 }
+*/
